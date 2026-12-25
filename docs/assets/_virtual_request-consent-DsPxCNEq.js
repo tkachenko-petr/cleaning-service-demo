@@ -1,0 +1,1 @@
+var e={publicPath:`/consent`,version:`0.1`};export{e as requestConsent};

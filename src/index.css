@@ -1,0 +1,12 @@
+@import "tailwindcss" source("./");
+@import "./styles/fresh-clean.css";
+
+@layer base {
+  html {
+    scroll-padding-block-start: calc(var(--site-header-height, 4.5rem) + 1rem);
+  }
+
+  html:has(#gallery-lightbox[open]) {
+    overflow: hidden;
+  }
+}

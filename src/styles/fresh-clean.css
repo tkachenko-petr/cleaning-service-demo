@@ -1,0 +1,45 @@
+@import "./onest.css";
+
+@theme static {
+  --font-sans: Onest, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+
+  --color-canvas: #f3faf9;
+  --color-surface: #ffffff;
+  --color-heading: #143a4b;
+  --color-accent: #087f83;
+  --color-accent-soft: #ddf2f0;
+  --color-muted: #46636c;
+  --color-card-border: #dce9e7;
+  --color-field-border: #6d9398;
+  --color-error: #b54747;
+  --color-accent-hover: color-mix(in srgb, var(--color-accent), var(--color-heading) 18%);
+  --color-accent-active: color-mix(in srgb, var(--color-accent), var(--color-heading) 32%);
+
+  --text-heading-1: clamp(2rem, 1.6rem + 2.4vw, 3.5rem);
+  --text-heading-1--line-height: 1.08;
+  --text-heading-2: clamp(1.625rem, 1.35rem + 1.2vw, 2.5rem);
+  --text-heading-2--line-height: 1.18;
+  --text-heading-3: clamp(1.25rem, 1.15rem + 0.45vw, 1.5rem);
+  --text-heading-3--line-height: 1.3;
+  --text-body: clamp(1rem, 0.9375rem + 0.25vw, 1.125rem);
+  --text-body--line-height: 1.6;
+  --text-button: 1rem;
+  --text-button--line-height: 1.4;
+
+  --radius-card: 1.125rem;
+  --shadow-card: 0 2px 8px color-mix(in srgb, var(--color-heading) 5%, transparent);
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-body text-muted;
+  }
+
+  h1, h2, h3 {
+    @apply font-semibold text-heading;
+  }
+
+  h1 { @apply text-heading-1; }
+  h2 { @apply text-heading-2; }
+  h3 { @apply text-heading-3; }
+}
