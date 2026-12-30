@@ -42,7 +42,7 @@ export function Footer({ page, pathname, onSettings }: { page: PublicPage; pathn
         <div className="mt-7 flex flex-wrap items-center justify-between gap-2 border-t border-card-border py-4 text-sm">
           <p>© 2026 Чисто и Ясно</p>
           <button type="button" id="cookie-settings" className={linkStyle} onClick={onSettings}>Настройки cookie</button>
-          <p className="rounded-md bg-accent-soft px-3 py-1 font-semibold text-heading">Учебный проект</p>
+          <p className="rounded-md bg-accent-soft px-3 py-1 font-semibold text-heading">Демонстрационный проект</p>
         </div>
       </div>
     </footer>

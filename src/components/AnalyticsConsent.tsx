@@ -57,7 +57,7 @@ export function AnalyticsConsent({ state, settings, close }: {
       className="cookie-panel fixed inset-x-0 z-10 mx-auto grid items-center rounded-2xl border border-card-border bg-surface p-3 text-sm leading-snug text-heading focus-visible:outline-2 focus-visible:outline-heading md:px-5">
       <div>
         <p id="cookie-title" className="sr-only">Настройки cookie</p>
-        <p><strong>Учебный режим.</strong> Это демонстрационный проект для портфолио. Разрешите учитывать расчёты и заявки без передачи данных внешним сервисам? Отказ не ограничит сайт.</p>
+        <p><strong>Демонстрационный режим.</strong> Разрешите учитывать расчёты и заявки без передачи данных внешним сервисам? Отказ не ограничит сайт.</p>
         <div className="flex flex-wrap gap-x-4 font-semibold decoration-accent">
           <a className={link} href={import.meta.env.BASE_URL + 'cookies/'} aria-label="О cookie — правила использования">О cookie</a>
           <a className={link} href={import.meta.env.BASE_URL + 'analytics-consent/'}>Согласие на аналитику</a>
