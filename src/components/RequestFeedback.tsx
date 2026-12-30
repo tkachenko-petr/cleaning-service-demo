@@ -9,7 +9,7 @@ export function RequestFeedback({ state }: { state: SubmissionState }) {
         <div className="rounded-xl bg-accent-soft px-4 py-3 text-heading">
           <p className="font-semibold">Тестовая заявка зарегистрирована</p>
           <p className="mt-1 break-all font-semibold tabular-nums">{state.requestId}</p>
-          <p className="mt-2">Это учебная регистрация. Менеджеру заявка не отправлена.</p>
+          <p className="mt-2">Подтверждение сформировано в браузере. Заявка менеджеру не отправлена. Уведомления не отправляются.</p>
         </div>
       )
     case 'rejected':

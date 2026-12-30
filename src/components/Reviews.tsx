@@ -12,7 +12,7 @@ export function Reviews() {
       <h2 id="reviews-heading" className="text-balance">Отзывы клиентов</h2>
       {customerReviews.some(({ isDemonstration }) => isDemonstration) && (
         <p className="mt-4 max-w-prose rounded-xl bg-accent-soft px-4 py-2.5 text-heading">
-          <strong>Учебная демонстрация.</strong> Представленные отзывы вымышлены и используются для показа интерфейса.
+          <strong>Примеры отзывов.</strong> Все отзывы вымышлены и используются для показа интерфейса.
         </p>
       )}
 

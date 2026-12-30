@@ -210,8 +210,8 @@ export function RequestForm({ order, previousCalculation, onScenarioChange, onOr
         <h2 id="contacts-heading" className="text-balance">Оставьте заявку на уборку</h2>
         <p className="mt-3 max-w-[43ch] text-pretty">Укажите контактные данные для согласования деталей заказа.</p>
         <p className="mt-5 rounded-xl border border-card-border bg-accent-soft px-4 py-3 text-heading">
-          <strong>Учебный режим Mock.</strong>{' '}
-          Используйте вымышленные данные. Отправка и учёт согласия имитируются.
+          <strong>Демонстрационный режим.</strong>{' '}
+          Используйте только вымышленные данные. Отправка заявки и регистрация согласия имитируются. Реальные заказы не принимаются.
         </p>
         {import.meta.env.DEV && (
           <details className="mt-5 rounded-xl border border-dashed border-field-border px-4 py-3">
@@ -362,7 +362,7 @@ export function RequestForm({ order, previousCalculation, onScenarioChange, onOr
                 <a href={import.meta.env.BASE_URL + 'privacy/'} target="_blank" rel="noopener noreferrer" className="rounded-sm text-heading underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-heading">Политика обработки данных (новая вкладка)</a>
                 {consentVersion && <span className="mt-1 block">Редакция согласия {consentVersion}</span>}
               </p>
-              {choice.error && <p id="request-consent-error" role="alert" className="font-semibold text-error">Отметьте согласие, чтобы отправить учебную заявку.</p>}
+              {choice.error && <p id="request-consent-error" role="alert" className="font-semibold text-error">Отметьте согласие, чтобы отправить тестовую заявку.</p>}
               {!consentVersion && <p role="status">{consentVersion === null ? 'Проверяем редакцию согласия…' : 'Допустимая редакция согласия недоступна. Отправка приостановлена.'}</p>}
             </fieldset>
           )}

@@ -46,6 +46,9 @@ export function Hero({ onRequest }: { onRequest: MouseEventHandler<HTMLAnchorEle
             Оставить заявку
           </ButtonLink>
         </div>
+        <p className="mt-[1.125rem] w-fit rounded-xl bg-[#e0f3f1] px-3.5 py-2 text-[0.94rem] leading-[1.35] font-semibold text-balance text-[#0c686b]">
+          Демоверсия · Реальные заказы не принимаются
+        </p>
       </div>
 
       <HeroVisual />

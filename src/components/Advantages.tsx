@@ -33,7 +33,7 @@ export function Advantages() {
     >
       <h2 id="advantages-heading" className="text-balance">Уборка без лишних сложностей</h2>
       <p className="mt-3 max-w-[52ch] text-pretty">
-        На сайте можно будет выбрать вид уборки и решить, как оформить заявку.
+        Вы можете выбрать вид уборки и удобный способ оформления заявки.
       </p>
 
       <div className="mt-6 grid grid-cols-1 gap-4 sm:mt-8 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
